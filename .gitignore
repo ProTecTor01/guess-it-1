@@ -67,3 +67,5 @@ Network Trash Folder
 Temporary Items
 .apdisk
 
+# Project-local temporary tester copy
+/tester-temp/
